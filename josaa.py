@@ -3,7 +3,7 @@ import pandas as pd # type: ignore
 pd.set_option('display.max_rows', None)  # Show all rows
 pd.set_option('display.max_columns', None)  # Show all columns
 pd.set_option('display.width', None)  # No line wrapping
-pd.set_option('display.max_colwidth',20)  # Show full column content
+pd.set_option('display.max_colwidth',15)  # Show full column content
 
 y26 = pd.read_csv(r"G:\ANJAZ\anjaz\Codes\JoSAA\2026.csv")
 yMe = pd.read_csv(r"G:\ANJAZ\anjaz\Codes\JoSAA\Locked_Choices.csv")
@@ -40,6 +40,8 @@ fill26['College_Mult'] = fill26['key'].apply(lambda x: get_multiplier(x, rnk))
 fill26 = fill26.dropna(subset=['College_Mult'])
 fill26.sort_values(by=['College_Mult'], ascending=[True], inplace=True)
 filter(fill26, 10)
+fill26 = fill26.reset_index(drop=True)
+fill26 = fill26.drop(columns=[fill26.columns[0], fill26.columns[1], fill26.columns[2]])
 print(fill26)
 
 #fill26.to_csv(r"C:\Users\anjaz\Downloads\fill26.csv")
