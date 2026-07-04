@@ -13,7 +13,9 @@ yMe['key'] = yMe['Institute'].astype(str) + '_' + yMe['Academic Program'].astype
 Rank1 = 6700
 Rank2 = 14000
 buffer = 1000
+
 print(y26['type'].unique())
+
 fill26 = y26[
     (y26['gender'] == 'Gender-Neutral') &
     (y26['quota'].isin(['AI', 'OS'])) &
