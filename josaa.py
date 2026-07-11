@@ -5,14 +5,14 @@ pd.set_option('display.max_columns', None)  # Show all columns
 pd.set_option('display.width', None)  # No line wrapping
 pd.set_option('display.max_colwidth',15)  # Show full column content
 
-y26 = pd.read_csv(r"G:\ANJAZ\anjaz\Codes\JoSAA\2026_R2.csv")
+y26 = pd.read_csv(r"G:\ANJAZ\anjaz\Codes\JoSAA\2026_R4.csv")
 yMe = pd.read_csv(r"G:\ANJAZ\anjaz\Codes\JoSAA\Locked_Choices.csv")
 
 yMe['key'] = yMe['Institute'].astype(str) + '_' + yMe['Academic Program'].astype(str)
 
 Rank1 = 6700
 Rank2 = 14000
-buffer = 1000
+buffer = 700
 
 print(y26['type'].unique())
 
